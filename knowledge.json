@@ -1,0 +1,11 @@
+[
+  {
+    "id": "education",
+    "questions": [
+      "Where does Pallav study?",
+      "Which university does Pallav attend?"
+    ],
+    "answer": "Pallav is a computer science undergraduate at IIT Delhi.",
+    "source": "https://pallav-cseiitd.github.io/"
+  }
+]
